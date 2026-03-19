@@ -1,0 +1,12 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "Xiaxi's personal portfolio website",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o --cors"
+  },
+  "keywords": ["portfolio", "personal-website"],
+  "author": "xia xi",
+  "license": "MIT"
+}
